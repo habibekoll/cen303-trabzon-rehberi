@@ -214,23 +214,68 @@ img {
 .hero-bolumu {
   background: linear-gradient(135deg, var(--renk-bordo-koyu) 0%, var(--renk-bordo) 52%, var(--renk-yesil) 100%);
   color: var(--renk-beyaz);
-  padding: 4.5rem 0;
-  text-align: center;
+  padding: 4rem 0;
+}
+
+.hero-icerik {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.hero-metin {
+  text-align: left;
+}
+
+.hero-etiket {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.35rem 0.85rem;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: var(--renk-beyaz);
 }
 
 .hero-bolumu h1 {
   color: var(--renk-beyaz);
-  font-size: 2.6rem;
+  font-size: 2.65rem;
   font-weight: 800;
   margin-bottom: 1rem;
   letter-spacing: -0.02em;
 }
 
 .hero-bolumu p {
-  max-width: 640px;
-  margin: 0 auto 2rem;
-  font-size: 1.12rem;
+  max-width: 560px;
+  margin: 0 0 2rem;
+  font-size: 1.1rem;
   color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-gorsel-kart {
+  border-radius: 16px;
+  overflow: hidden;
+  border: 3px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+  aspect-ratio: 16 / 9;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.hero-gorsel {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.hero-gorsel-kart:hover .hero-gorsel {
+  transform: scale(1.03);
 }
 
 .cta-buton {
