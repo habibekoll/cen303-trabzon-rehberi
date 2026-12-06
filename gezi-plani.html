@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trabzon gezi planınıza eklediğiniz favori mekanları yönetin ve yeni gezi önerilerinizi bize iletin.">
+  <title>Trabzon Rehberi | Gezi Planım ve İletişim</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-icerik">
+      <a href="index.html" class="marka">Trabzon Rehberi</a>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="ana-menu"
+        aria-label="Gezinme menüsünü aç veya kapat"
+      >
+        Menü
+      </button>
+
+      <nav id="ana-menu" class="ana-nav" aria-label="Ana gezinme menüsü">
+        <ul class="nav-listesi">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="kesfet.html">Keşfet</a></li>
+          <li><a href="gezi-plani.html" aria-current="page">Gezi Planım &amp; İletişim</a></li>
+        </ul>
+        <button
+          type="button"
+          id="tema-degistir"
+          class="tema-btn"
+          aria-label="Karanlık veya aydınlık temaya geç"
+        >
+          Karanlık Mod
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="favoriler-bolumu" class="favoriler-bolumu" aria-labelledby="favoriler-baslik">
+      <div class="container">
+        <h1 id="favoriler-baslik">Gezi Planım (Favorilerim)</h1>
+        <p id="favori-durum" class="durum-mesaji" role="status">
+          Kaydettiğiniz mekan ve lezzetler burada listelenecektir.
+        </p>
+        <div id="favori-listesi" class="mekan-grid"></div>
+      </div>
+    </section>
+
+    <section id="iletisim-bolumu" class="iletisim-bolumu" aria-labelledby="iletisim-baslik">
+      <div class="container">
+        <article class="form-karti">
+          <h2 id="iletisim-baslik">Gezi Önerisi ve İletişim Formu</h2>
+          <p>Trabzon rehberine eklenmesini istediğiniz yerleri veya görüşlerinizi paylaşabilirsiniz.</p>
+
+          <form id="iletisim-formu" novalidate>
+            <div class="form-alan">
+              <label for="ad-soyad">Ad Soyad</label>
+              <input
+                type="text"
+                id="ad-soyad"
+                name="adSoyad"
+                required
+                minlength="3"
+                placeholder="Adınız ve soyadınız"
+              >
+              <span class="hata-mesaji" id="hata-ad-soyad" aria-live="polite"></span>
+            </div>
+
+            <div class="form-alan">
+              <label for="eposta">E-posta Adresi</label>
+              <input
+                type="email"
+                id="eposta"
+                name="eposta"
+                required
+                placeholder="ornek@eposta.com"
+              >
+              <span class="hata-mesaji" id="hata-eposta" aria-live="polite"></span>
+            </div>
+
+            <div class="form-alan">
+              <label for="oneri-kategori">Konu / Kategori</label>
+              <select id="oneri-kategori" name="kategori" required>
+                <option value="">Bir kategori seçiniz</option>
+                <option value="tarihi">Tarihi Yer Önerisi</option>
+                <option value="doga">Doğa ve Yayla Önerisi</option>
+                <option value="lezzet">Yöresel Lezzet Önerisi</option>
+                <option value="genel">Genel Görüş / İletişim</option>
+              </select>
+              <span class="hata-mesaji" id="hata-kategori" aria-live="polite"></span>
+            </div>
+
+            <div class="form-alan">
+              <label for="mesaj">Mesajınız veya Öneriniz</label>
+              <textarea
+                id="mesaj"
+                name="mesaj"
+                rows="4"
+                required
+                minlength="10"
+                placeholder="En az 10 karakterlik mesajınızı yazınız..."
+              ></textarea>
+              <span class="hata-mesaji" id="hata-mesaj" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="gonder-btn">Öneriyi Gönder</button>
+            <p id="form-geri-bildirim" class="form-geri-bildirim" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-icerik">
+      <p>&copy; 2026 Trabzon Rehberi &middot; CEN303 Web Mobil Programlama Final Projesi</p>
+      <nav aria-label="Alt menü">
+        <ul class="footer-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="kesfet.html">Keşfet</a></li>
+          <li><a href="gezi-plani.html">Gezi Planım &amp; İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

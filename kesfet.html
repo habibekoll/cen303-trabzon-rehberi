@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trabzon'daki gezilecek tarihi yerler, yaylalar ve yöresel lezzetleri kategorilere göre filtreleyin ve gezi planınıza ekleyin.">
+  <title>Trabzon Rehberi | Keşfet</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-icerik">
+      <a href="index.html" class="marka">Trabzon Rehberi</a>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="ana-menu"
+        aria-label="Gezinme menüsünü aç veya kapat"
+      >
+        Menü
+      </button>
+
+      <nav id="ana-menu" class="ana-nav" aria-label="Ana gezinme menüsü">
+        <ul class="nav-listesi">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="kesfet.html" aria-current="page">Keşfet</a></li>
+          <li><a href="gezi-plani.html">Gezi Planım &amp; İletişim</a></li>
+        </ul>
+        <button
+          type="button"
+          id="tema-degistir"
+          class="tema-btn"
+          aria-label="Karanlık veya aydınlık temaya geç"
+        >
+          Karanlık Mod
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="kesfet-baslik" class="sayfa-baslik">
+      <div class="container">
+        <h1>Trabzon'u Keşfet</h1>
+        <p>Tarihi yapıları, yaylaları ve yöresel lezzetleri arayarak kendi gezi planınıza ekleyin.</p>
+      </div>
+    </section>
+
+    <section id="filtre-alani" class="filtre-bolumu" aria-label="Arama ve kategori filtreleme">
+      <div class="container">
+        <div class="arama-grubu">
+          <label for="arama-kutusu">Mekan veya Lezzet Ara</label>
+          <input
+            type="search"
+            id="arama-kutusu"
+            placeholder="Örn: Sümela, Uzungöl, Kuymak..."
+            autocomplete="off"
+          >
+        </div>
+
+        <div class="kategori-butonlari" role="group" aria-label="Kategori filtreleri">
+          <button type="button" class="kategori-btn aktif" data-kategori="tumu">Tümü</button>
+          <button type="button" class="kategori-btn" data-kategori="tarihi">Tarihi Yerler</button>
+          <button type="button" class="kategori-btn" data-kategori="doga">Doğa &amp; Yaylalar</button>
+          <button type="button" class="kategori-btn" data-kategori="lezzet">Yöresel Lezzetler</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="mekanlar-bolumu" class="mekanlar-bolumu" aria-labelledby="mekanlar-baslik">
+      <div class="container">
+        <h2 id="mekanlar-baslik">Gezilecek Yerler ve Lezzetler</h2>
+        <p id="durum-mesaji" class="durum-mesaji" role="status">
+          Mekan ve lezzet kartları JSON veri seti eklendiğinde burada listelenecektir.
+        </p>
+        <div id="mekan-listesi" class="mekan-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-icerik">
+      <p>&copy; 2026 Trabzon Rehberi &middot; CEN303 Web Mobil Programlama Final Projesi</p>
+      <nav aria-label="Alt menü">
+        <ul class="footer-linkler">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="kesfet.html">Keşfet</a></li>
+          <li><a href="gezi-plani.html">Gezi Planım &amp; İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
