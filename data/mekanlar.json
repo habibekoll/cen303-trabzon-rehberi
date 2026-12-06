@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sumela-manastiri",
+    "ad": "Sümela Manastırı",
+    "kategori": "tarihi",
+    "kategoriEtiketi": "Tarihi Yerler",
+    "ilce": "Maçka",
+    "ozet": "Altındere Vadisi'ne bakan sarp Karadağ kayalıklarına 4. yüzyılda kurulan, freskleri ve taş mimarisiyle ünlü tarihi manastır.",
+    "ipucu": "Sabah erken saatlerde giderseniz vadi sisinin açılışını izleyip daha sakin gezebilirsiniz.",
+    "ziyaretSuresi": "2 - 3 saat",
+    "gorsel": "img/sumela-manastiri.jpg",
+    "alt": "Maçka Altındere Vadisi'ndeki sarp kayalıklara oyulmuş tarihi Sümela Manastırı"
+  },
+  {
+    "id": "trabzon-ayasofya",
+    "ad": "Trabzon Ayasofya Camii ve Müzesi",
+    "kategori": "tarihi",
+    "kategoriEtiketi": "Tarihi Yerler",
+    "ilce": "Ortahisar",
+    "ozet": "13. yüzyılda Komnenos Krallığı döneminde inşa edilen, taş kabartmaları, freskleri ve Karadeniz manzaralı bahçesiyle öne çıkan yapı.",
+    "ipucu": "Gün batımına yakın saatlerde bahçesinden Karadeniz kıyı şeridini izlemek oldukça keyiflidir.",
+    "ziyaretSuresi": "1 saat",
+    "gorsel": "img/ayasofya-trabzon.jpg",
+    "alt": "Tarihi taş mimarisi ve yeşil bahçesiyle Trabzon Ayasofya Camii ve Müzesi"
+  },
+  {
+    "id": "ataturk-kosku",
+    "ad": "Atatürk Köşkü",
+    "kategori": "tarihi",
+    "kategoriEtiketi": "Tarihi Yerler",
+    "ilce": "Ortahisar (Soğuksu)",
+    "ozet": "Gazi Mustafa Kemal Atatürk'ün Trabzon ziyaretlerinde konakladığı, çam ormanları içindeki 19. yüzyıl sonu mimariye sahip beyaz köşk.",
+    "ipucu": "Bahar ve yaz aylarında çiçeklerle bezeli bahçesi fotoğraf çekmek için idealdir.",
+    "ziyaretSuresi": "1 - 1,5 saat",
+    "gorsel": "img/ataturk-kosku.jpg",
+    "alt": "Soğuksu çam ormanları içinde yer alan beyaz renkli tarihi Atatürk Köşkü ve bahçesi"
+  },
+  {
+    "id": "uzungol",
+    "ad": "Uzungöl",
+    "kategori": "doga",
+    "kategoriEtiketi": "Doğa & Yaylalar",
+    "ilce": "Çaykara",
+    "ozet": "Haldizen Deresi'nin önünün kapanmasıyla oluşmuş, ladin ormanları ve sisli dağlarla çevrili Trabzon'un simge doğa harikası.",
+    "ipucu": "Seyir terasına çıkarak gölü ve vadiyi tepeden gören panoramik manzarayı mutlaka görün.",
+    "ziyaretSuresi": "Yarım gün",
+    "gorsel": "img/uzungol.jpg",
+    "alt": "Çam ormanları ve sisli dağların çevrelediği Çaykara Uzungöl manzarası"
+  },
+  {
+    "id": "cal-magarasi",
+    "ad": "Çal Mağarası",
+    "kategori": "doga",
+    "kategoriEtiketi": "Doğa & Yaylalar",
+    "ilce": "Düzköy",
+    "ozet": "İçinden küçük bir yeraltı deresi geçen, sarkıtları, dikitleri ve ahşap yürüyüş yollarıyla dünyanın en uzun mağaralarından biri.",
+    "ipucu": "Mağara içi yıl boyunca serin olduğu için yanınızda ince bir hırka bulundurmanız iyi olur.",
+    "ziyaretSuresi": "1 - 1,5 saat",
+    "gorsel": "img/cal-magarasi.jpg",
+    "alt": "Aydınlatılmış sarkıtlar ve ahşap yürüyüş yoluyla Düzköy Çal Mağarası içi"
+  },
+  {
+    "id": "hidirnebi-yaylasi",
+    "ad": "Hıdırnebi Yaylası",
+    "kategori": "doga",
+    "kategoriEtiketi": "Doğa & Yaylalar",
+    "ilce": "Akçaabat",
+    "ozet": "1600 metre rakımda bulut denizinin üzerinde konumlanan, temiz havası ve geleneksel ahşap yayla evleriyle ünlü yayla.",
+    "ipucu": "Sis çöktüğünde bulutların üzerinde yürüyormuş hissi veren gün doğumu saatlerini tercih edin.",
+    "ziyaretSuresi": "2 - 4 saat",
+    "gorsel": "img/hidirnebi-yaylasi.jpg",
+    "alt": "Bulut denizinin üzerinde yemyeşil çimenleri ve ahşap evleriyle Hıdırnebi Yaylası"
+  },
+  {
+    "id": "boztepe",
+    "ad": "Boztepe Seyir Terası",
+    "kategori": "doga",
+    "kategoriEtiketi": "Doğa & Yaylalar",
+    "ilce": "Ortahisar",
+    "ozet": "Trabzon şehir merkezini, limanı ve Karadeniz'in mavisini kuş bakışı izleyebileceğiniz şehrin en popüler seyir noktası.",
+    "ipucu": "Gün batımında semaver çayı eşliğinde şehrin ışıklarının yanışını izlemek unutulmazdır.",
+    "ziyaretSuresi": "1,5 - 2 saat",
+    "gorsel": "img/boztepe.jpg",
+    "alt": "Gün batımında Trabzon şehir merkezi ve Karadeniz manzarasına bakan Boztepe seyir terası"
+  },
+  {
+    "id": "akcaabat-koftesi",
+    "ad": "Akçaabat Köftesi",
+    "kategori": "lezzet",
+    "kategoriEtiketi": "Yöresel Lezzetler",
+    "ilce": "Akçaabat",
+    "ozet": "Coğrafi işaretli, yörede yetişen danaların eti, bayat ekmek ve sarımsakla yoğrulup kömür ateşinde pişirilen meşhur lezzet.",
+    "ipucu": "Yanında közlenmiş biber, domates ve piyaz ile sahil şeridindeki köftecilerde tadabilirsiniz.",
+    "ziyaretSuresi": "Öğün önerisi",
+    "gorsel": "img/akcaabat-koftesi.jpg",
+    "alt": "Közlenmiş biber ve pide eşliğinde servis edilen geleneksel Akçaabat Köftesi"
+  },
+  {
+    "id": "kuymak",
+    "ad": "Trabzon Kuymağı (Mıhlama)",
+    "kategori": "lezzet",
+    "kategoriEtiketi": "Yöresel Lezzetler",
+    "ilce": "Trabzon Geneli",
+    "ozet": "Hakiki Trabzon tereyağı, fırınlanmış mısır unu ve uzayan tel/kolot peynirinin bakır sahanda buluştuğu Karadeniz kahvaltısı yıldızı.",
+    "ipucu": "Sıcakken ve peyniri uzarken Vakfıkebir ekmeği ile paylaşarak yemek en lezzetli halidir.",
+    "ziyaretSuresi": "Kahvaltı önerisi",
+    "gorsel": "img/kuymak.jpg",
+    "alt": "Bakır sahanda erimiş uzayan peyniriyle sıcak Trabzon Kuymağı"
+  },
+  {
+    "id": "hamsikoy-sutlaci",
+    "ad": "Hamsiköy Sütlacı",
+    "kategori": "lezzet",
+    "kategoriEtiketi": "Yöresel Lezzetler",
+    "ilce": "Maçka (Hamsiköy)",
+    "ozet": "Zigana eteklerindeki yayla sütüyle hazırlanıp taş fırında üzeri nar gibi kızartılan, kavrulmuş fındıklı coğrafi işaretli tatlı.",
+    "ipucu": "Sümela Manastırı dönüşünde Hamsiköy'de mola verip taze güveçte sıcak veya soğuk tadabilirsiniz.",
+    "ziyaretSuresi": "Tatlı molası",
+    "gorsel": "img/hamsikoy-sutlaci.jpg",
+    "alt": "Güveç kasede üzeri kızarmış ve fındık serpilmiş geleneksel Hamsiköy Sütlacı"
+  }
+]

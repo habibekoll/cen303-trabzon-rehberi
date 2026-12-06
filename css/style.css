@@ -212,19 +212,46 @@ img {
    Kahraman (Hero) ve Sayfa Basliklari
    ========================================================================== */
 .hero-bolumu {
-  background: linear-gradient(135deg, var(--renk-bordo-koyu) 0%, var(--renk-bordo) 52%, var(--renk-yesil) 100%);
+  position: relative;
+  overflow: hidden;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  background-color: var(--renk-bordo-koyu);
   color: var(--renk-beyaz);
-  padding: 4rem 0;
+  padding: 4.5rem 0;
+}
+
+.hero-arka-gorsel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+.hero-katman {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(28, 7, 15, 0.82) 0%,
+    rgba(45, 11, 24, 0.45) 48%,
+    rgba(15, 42, 68, 0.25) 100%
+  );
 }
 
 .hero-icerik {
-  display: grid;
-  grid-template-columns: 1.05fr 1fr;
-  align-items: center;
-  gap: 2.5rem;
+  position: relative;
+  z-index: 2;
+  width: 100%;
 }
 
 .hero-metin {
+  max-width: 520px;
   text-align: left;
 }
 
@@ -237,45 +264,26 @@ img {
   padding: 0.35rem 0.85rem;
   margin-bottom: 1rem;
   border-radius: 999px;
-  background-color: rgba(255, 255, 255, 0.16);
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  background-color: rgba(122, 17, 38, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.35);
   color: var(--renk-beyaz);
 }
 
 .hero-bolumu h1 {
   color: var(--renk-beyaz);
-  font-size: 2.65rem;
+  font-size: 2.75rem;
   font-weight: 800;
   margin-bottom: 1rem;
   letter-spacing: -0.02em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
 }
 
 .hero-bolumu p {
-  max-width: 560px;
+  max-width: 500px;
   margin: 0 0 2rem;
   font-size: 1.1rem;
-  color: rgba(255, 255, 255, 0.92);
-}
-
-.hero-gorsel-kart {
-  border-radius: 16px;
-  overflow: hidden;
-  border: 3px solid rgba(255, 255, 255, 0.28);
-  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
-  aspect-ratio: 16 / 9;
-  background-color: rgba(0, 0, 0, 0.2);
-}
-
-.hero-gorsel {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  transition: transform 0.4s ease;
-}
-
-.hero-gorsel-kart:hover .hero-gorsel {
-  transform: scale(1.03);
+  color: rgba(255, 255, 255, 0.95);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
 }
 
 .cta-buton {
@@ -368,6 +376,38 @@ section h2::after,
   padding: 1.5rem;
   box-shadow: var(--golge-kart);
   transition: transform var(--gecis-suresi), box-shadow var(--gecis-suresi), border-color var(--gecis-suresi);
+}
+
+.rota-karti {
+  overflow: hidden;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.rota-gorsel-kapsayici {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--renk-yuzey-ikincil);
+}
+
+.rota-gorsel {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.rota-karti:hover .rota-gorsel {
+  transform: scale(1.05);
+}
+
+.rota-icerik {
+  padding: 1.35rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  flex: 1;
 }
 
 .ozet-karti:hover,
@@ -653,8 +693,16 @@ body.bordo-mavi-mod .menu-toggle:hover {
 }
 
 body.bordo-mavi-mod .hero-bolumu {
-  background: linear-gradient(135deg, rgba(75, 8, 22, 0.72) 0%, rgba(20, 83, 128, 0.72) 100%);
-  border-bottom: 1px solid rgba(125, 211, 252, 0.28);
+  border-bottom: 2px solid rgba(125, 211, 252, 0.38);
+}
+
+body.bordo-mavi-mod .hero-katman {
+  background: linear-gradient(
+    90deg,
+    rgba(65, 8, 22, 0.78) 0%,
+    rgba(90, 12, 30, 0.38) 50%,
+    rgba(20, 83, 128, 0.32) 100%
+  );
 }
 
 body.bordo-mavi-mod .sayfa-baslik {
@@ -734,27 +782,8 @@ body.bordo-mavi-mod .footer-linkler a:hover {
    ========================================================================== */
 @media (max-width: 1024px) {
   .hero-bolumu {
-    padding: 3.25rem 0;
-  }
-
-  .hero-icerik {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-    text-align: center;
-  }
-
-  .hero-metin {
-    text-align: center;
-  }
-
-  .hero-bolumu p {
-    margin: 0 auto 1.75rem;
-  }
-
-  .hero-gorsel-kart {
-    max-width: 640px;
-    width: 100%;
-    margin: 0 auto;
+    min-height: 420px;
+    padding: 3.5rem 0;
   }
 
   .ozet-grid,
@@ -818,6 +847,20 @@ body.bordo-mavi-mod .footer-linkler a:hover {
     width: 100%;
     text-align: center;
     padding: 0.65rem 0.95rem;
+  }
+
+  .hero-bolumu {
+    min-height: 360px;
+    padding: 3rem 0;
+  }
+
+  .hero-katman {
+    background: linear-gradient(
+      180deg,
+      rgba(28, 7, 15, 0.72) 0%,
+      rgba(28, 7, 15, 0.56) 60%,
+      rgba(15, 42, 68, 0.72) 100%
+    );
   }
 
   .hero-bolumu h1 {
