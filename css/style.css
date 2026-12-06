@@ -559,3 +559,297 @@ section h2::after,
 .footer-linkler a:hover {
   color: var(--renk-bordo);
 }
+
+/* ==========================================================================
+   Karanlik Mod ve Bordo-Mavi Mod (classList ile gecis)
+   ========================================================================== */
+body.karanlik-mod {
+  --renk-arka-plan: #0d1520;
+  --renk-yuzey: #162130;
+  --renk-yuzey-ikincil: #111b28;
+  --renk-metin: #edf2f7;
+  --renk-metin-ikincil: #b4c2d0;
+  --renk-sinir: #2b3b4e;
+  --renk-bordo: #c93b56;
+  --renk-bordo-koyu: #9e243c;
+  --renk-mavi: #4aa3dc;
+  --renk-mavi-acik: #1b3147;
+  --renk-yesil: #2ca57d;
+  --golge-kart: 0 4px 18px rgba(0, 0, 0, 0.38);
+  --golge-hover: 0 10px 26px rgba(74, 163, 220, 0.22);
+}
+
+body.karanlik-mod .nav-listesi a:hover {
+  background-color: var(--renk-mavi-acik);
+  color: #8fd3ff;
+}
+
+body.karanlik-mod .hata-mesaji {
+  color: #fca5a5;
+}
+
+body.karanlik-mod .form-geri-bildirim {
+  color: #86efac;
+}
+
+/* Bordo-Mavi Mod: Tum ekran arka plani dogrudan Bordo-Mavi */
+body.bordo-mavi-mod {
+  --renk-arka-plan: #5c0d1e;
+  --renk-yuzey: rgba(14, 28, 48, 0.82);
+  --renk-yuzey-ikincil: rgba(88, 11, 26, 0.42);
+  --renk-metin: #ffffff;
+  --renk-metin-ikincil: #dbeafe;
+  --renk-sinir: rgba(125, 211, 252, 0.35);
+  --renk-bordo: #f43f5e;
+  --renk-bordo-koyu: #be123c;
+  --renk-mavi: #38bdf8;
+  --renk-mavi-acik: rgba(56, 189, 248, 0.2);
+  --renk-yesil: #1d6fa5;
+  --golge-kart: 0 8px 24px rgba(0, 0, 0, 0.32);
+  --golge-hover: 0 12px 30px rgba(56, 189, 248, 0.25);
+
+  background: linear-gradient(135deg, #4b0816 0%, #7a1126 46%, #145380 100%);
+  background-attachment: fixed;
+}
+
+body.bordo-mavi-mod .site-header {
+  background-color: rgba(60, 7, 19, 0.94);
+  border-bottom-color: #38bdf8;
+}
+
+body.bordo-mavi-mod .marka {
+  color: #7dd3fc;
+}
+
+body.bordo-mavi-mod .marka:hover {
+  color: #ffffff;
+}
+
+body.bordo-mavi-mod .nav-listesi a {
+  color: #f8fafc;
+}
+
+body.bordo-mavi-mod .nav-listesi a:hover {
+  background-color: rgba(56, 189, 248, 0.24);
+  color: #ffffff;
+}
+
+body.bordo-mavi-mod .nav-listesi a[aria-current="page"] {
+  background-color: #1d6fa5;
+  color: #ffffff;
+}
+
+body.bordo-mavi-mod .tema-btn,
+body.bordo-mavi-mod .menu-toggle {
+  border-color: #7dd3fc;
+  background-color: rgba(29, 111, 165, 0.38);
+  color: #ffffff;
+}
+
+body.bordo-mavi-mod .tema-btn:hover,
+body.bordo-mavi-mod .menu-toggle:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+body.bordo-mavi-mod .hero-bolumu {
+  background: linear-gradient(135deg, rgba(75, 8, 22, 0.72) 0%, rgba(20, 83, 128, 0.72) 100%);
+  border-bottom: 1px solid rgba(125, 211, 252, 0.28);
+}
+
+body.bordo-mavi-mod .sayfa-baslik {
+  background: linear-gradient(135deg, rgba(122, 17, 38, 0.85) 0%, rgba(29, 111, 165, 0.85) 100%);
+}
+
+body.bordo-mavi-mod .ozet-karti h3,
+body.bordo-mavi-mod .rota-karti h3 {
+  color: #7dd3fc;
+}
+
+body.bordo-mavi-mod .hava-karti {
+  border-left-color: #38bdf8;
+}
+
+body.bordo-mavi-mod .arama-grubu input,
+body.bordo-mavi-mod .form-alan input,
+body.bordo-mavi-mod .form-alan select,
+body.bordo-mavi-mod .form-alan textarea {
+  background-color: rgba(10, 20, 36, 0.85);
+  color: #ffffff;
+  border-color: rgba(125, 211, 252, 0.45);
+}
+
+body.bordo-mavi-mod .arama-grubu input::placeholder,
+body.bordo-mavi-mod .form-alan input::placeholder,
+body.bordo-mavi-mod .form-alan textarea::placeholder {
+  color: #cbd5e1;
+}
+
+body.bordo-mavi-mod .kategori-btn {
+  background-color: rgba(14, 28, 48, 0.82);
+  color: #ffffff;
+  border-color: rgba(125, 211, 252, 0.4);
+}
+
+body.bordo-mavi-mod .kategori-btn:hover {
+  border-color: #7dd3fc;
+  color: #7dd3fc;
+}
+
+body.bordo-mavi-mod .kategori-btn.aktif {
+  background-color: #1d6fa5;
+  border-color: #7dd3fc;
+  color: #ffffff;
+}
+
+body.bordo-mavi-mod .gonder-btn {
+  background-color: #1d6fa5;
+  border: 1px solid #7dd3fc;
+}
+
+body.bordo-mavi-mod .gonder-btn:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+body.bordo-mavi-mod .hata-mesaji {
+  color: #fecaca;
+}
+
+body.bordo-mavi-mod .form-geri-bildirim {
+  color: #bbf7d0;
+}
+
+body.bordo-mavi-mod .site-footer {
+  background-color: rgba(12, 22, 38, 0.9);
+  border-top-color: rgba(125, 211, 252, 0.32);
+}
+
+body.bordo-mavi-mod .footer-linkler a:hover {
+  color: #7dd3fc;
+}
+
+/* ==========================================================================
+   Duyarli Tasarim (Responsive Kirilma Noktalari: 1024px ve 768px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .hero-bolumu {
+    padding: 3.25rem 0;
+  }
+
+  .hero-icerik {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .hero-metin {
+    text-align: center;
+  }
+
+  .hero-bolumu p {
+    margin: 0 auto 1.75rem;
+  }
+
+  .hero-gorsel-kart {
+    max-width: 640px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .ozet-grid,
+  .rota-grid,
+  .mekan-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .header-icerik {
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ana-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+    padding: 1rem 1.25rem 1.25rem;
+    background-color: var(--renk-yuzey);
+    border-top: 1px solid var(--renk-sinir);
+    border-bottom: 3px solid var(--renk-bordo);
+    box-shadow: var(--golge-kart);
+    z-index: 99;
+  }
+
+  body.bordo-mavi-mod .ana-nav {
+    background-color: rgba(60, 7, 19, 0.97);
+    border-bottom-color: #38bdf8;
+  }
+
+  .ana-nav.acik {
+    display: flex;
+  }
+
+  .nav-listesi {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.4rem;
+    width: 100%;
+  }
+
+  .nav-listesi a {
+    display: block;
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+  }
+
+  .tema-btn {
+    width: 100%;
+    text-align: center;
+    padding: 0.65rem 0.95rem;
+  }
+
+  .hero-bolumu h1 {
+    font-size: 2rem;
+  }
+
+  .sayfa-baslik h1 {
+    font-size: 1.75rem;
+  }
+
+  .ozet-bolumu,
+  .hava-bolumu,
+  .rotalar-bolumu,
+  .filtre-bolumu,
+  .mekanlar-bolumu,
+  .favoriler-bolumu,
+  .iletisim-bolumu {
+    padding: 2.25rem 0;
+  }
+
+  .ozet-grid,
+  .rota-grid,
+  .mekan-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-icerik {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-linkler {
+    justify-content: center;
+  }
+}
