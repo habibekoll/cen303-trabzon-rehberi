@@ -1,0 +1,516 @@
+/* ==========================================================================
+   Trabzon Rehberi - Ana Stil Dosyasi
+   Tek harici stil dosyasi (Framework/kutuphane kullanilmaz)
+   ========================================================================== */
+
+:root {
+  /* Bordo-Mavi ve Karadeniz Yesili Renk Paleti */
+  --renk-bordo: #7a1126;
+  --renk-bordo-koyu: #580b1a;
+  --renk-mavi: #1d6fa5;
+  --renk-mavi-acik: #e8f3fa;
+  --renk-yesil: #1e6b52;
+  --renk-yesil-acik: #e7f4ef;
+
+  /* Yuzey ve Metin Renkleri */
+  --renk-arka-plan: #f6f8fa;
+  --renk-yuzey: #ffffff;
+  --renk-yuzey-ikincil: #edf2f6;
+  --renk-metin: #18222d;
+  --renk-metin-ikincil: #4d5d6d;
+  --renk-sinir: #d3dde6;
+  --renk-beyaz: #ffffff;
+
+  /* Durum Renkleri */
+  --renk-hata: #b91c1c;
+  --renk-basari: #15803d;
+
+  /* Tipografi */
+  --font-baslik: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-govde: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  /* Golge, Kose ve Gecis */
+  --golge-kart: 0 4px 16px rgba(24, 34, 45, 0.08);
+  --golge-hover: 0 10px 24px rgba(122, 17, 38, 0.14);
+  --yaricap-kart: 12px;
+  --yaricap-buton: 8px;
+  --gecis-suresi: 0.25s ease;
+}
+
+/* Temel Sifirlama ve Erisilebilirlik */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-govde);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--renk-metin);
+  background-color: var(--renk-arka-plan);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background-color var(--gecis-suresi), color var(--gecis-suresi);
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-baslik);
+  line-height: 1.25;
+  color: var(--renk-metin);
+}
+
+a {
+  color: var(--renk-mavi);
+  text-decoration: none;
+  transition: color var(--gecis-suresi), background-color var(--gecis-suresi);
+}
+
+a:hover {
+  color: var(--renk-bordo);
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--renk-mavi);
+  outline-offset: 2px;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ==========================================================================
+   Ortak Ust Gezinme (Flexbox)
+   ========================================================================== */
+.site-header {
+  background-color: var(--renk-yuzey);
+  border-bottom: 3px solid var(--renk-bordo);
+  box-shadow: 0 2px 10px rgba(24, 34, 45, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: background-color var(--gecis-suresi), border-color var(--gecis-suresi);
+}
+
+.header-icerik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  min-height: 70px;
+}
+
+.marka {
+  font-family: var(--font-baslik);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--renk-bordo);
+  letter-spacing: -0.02em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.marka:hover {
+  color: var(--renk-mavi);
+}
+
+.ana-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-listesi {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-listesi a {
+  display: inline-block;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--yaricap-buton);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--renk-metin);
+  transition: background-color var(--gecis-suresi), color var(--gecis-suresi), transform var(--gecis-suresi);
+}
+
+.nav-listesi a:hover {
+  background-color: var(--renk-mavi-acik);
+  color: var(--renk-bordo);
+}
+
+.nav-listesi a[aria-current="page"] {
+  background-color: var(--renk-bordo);
+  color: var(--renk-beyaz);
+}
+
+.nav-listesi a[aria-current="page"]:hover {
+  background-color: var(--renk-bordo-koyu);
+  color: var(--renk-beyaz);
+}
+
+.tema-btn,
+.menu-toggle {
+  font-family: var(--font-govde);
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--yaricap-buton);
+  border: 1.5px solid var(--renk-mavi);
+  background-color: var(--renk-mavi-acik);
+  color: var(--renk-mavi);
+  cursor: pointer;
+  transition: background-color var(--gecis-suresi), color var(--gecis-suresi), border-color var(--gecis-suresi), transform var(--gecis-suresi);
+}
+
+.tema-btn:hover,
+.menu-toggle:hover {
+  background-color: var(--renk-mavi);
+  color: var(--renk-beyaz);
+  transform: translateY(-1px);
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* ==========================================================================
+   Kahraman (Hero) ve Sayfa Basliklari
+   ========================================================================== */
+.hero-bolumu {
+  background: linear-gradient(135deg, var(--renk-bordo-koyu) 0%, var(--renk-bordo) 52%, var(--renk-yesil) 100%);
+  color: var(--renk-beyaz);
+  padding: 4.5rem 0;
+  text-align: center;
+}
+
+.hero-bolumu h1 {
+  color: var(--renk-beyaz);
+  font-size: 2.6rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.hero-bolumu p {
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  font-size: 1.12rem;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.cta-buton {
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  border-radius: var(--yaricap-buton);
+  background-color: var(--renk-beyaz);
+  color: var(--renk-bordo);
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  transition: background-color var(--gecis-suresi), color var(--gecis-suresi), transform var(--gecis-suresi);
+}
+
+.cta-buton:hover {
+  background-color: var(--renk-mavi);
+  color: var(--renk-beyaz);
+  transform: translateY(-2px);
+}
+
+.sayfa-baslik {
+  background: linear-gradient(135deg, var(--renk-bordo) 0%, var(--renk-mavi) 100%);
+  color: var(--renk-beyaz);
+  padding: 2.75rem 0;
+}
+
+.sayfa-baslik h1 {
+  color: var(--renk-beyaz);
+  font-size: 2.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.sayfa-baslik p {
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 650px;
+}
+
+/* ==========================================================================
+   Bolumler ve Kart Izgaralari (CSS Grid)
+   ========================================================================== */
+.ozet-bolumu,
+.hava-bolumu,
+.rotalar-bolumu,
+.filtre-bolumu,
+.mekanlar-bolumu,
+.favoriler-bolumu,
+.iletisim-bolumu {
+  padding: 3rem 0;
+}
+
+.hava-bolumu,
+.filtre-bolumu {
+  background-color: var(--renk-yuzey-ikincil);
+}
+
+section h2,
+.favoriler-bolumu h1 {
+  font-size: 1.7rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  padding-bottom: 0.6rem;
+}
+
+section h2::after,
+.favoriler-bolumu h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 64px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--renk-bordo), var(--renk-mavi));
+}
+
+.ozet-grid,
+.rota-grid,
+.mekan-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ozet-karti,
+.rota-karti,
+.hava-karti,
+.form-karti {
+  background-color: var(--renk-yuzey);
+  border: 1px solid var(--renk-sinir);
+  border-radius: var(--yaricap-kart);
+  padding: 1.5rem;
+  box-shadow: var(--golge-kart);
+  transition: transform var(--gecis-suresi), box-shadow var(--gecis-suresi), border-color var(--gecis-suresi);
+}
+
+.ozet-karti:hover,
+.rota-karti:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--golge-hover);
+  border-color: var(--renk-mavi);
+}
+
+.ozet-karti h3,
+.rota-karti h3 {
+  font-size: 1.2rem;
+  color: var(--renk-bordo);
+  margin-bottom: 0.6rem;
+}
+
+.ozet-karti p,
+.rota-karti p,
+.hava-karti p {
+  color: var(--renk-metin-ikincil);
+}
+
+.hava-karti {
+  border-left: 5px solid var(--renk-yesil);
+}
+
+/* ==========================================================================
+   Kesfet: Arama ve Kategori Filtreleri
+   ========================================================================== */
+.arama-grubu {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 1.25rem;
+  max-width: 460px;
+}
+
+.arama-grubu label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.arama-grubu input,
+.form-alan input,
+.form-alan select,
+.form-alan textarea {
+  width: 100%;
+  font-family: var(--font-govde);
+  font-size: 0.98rem;
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid var(--renk-sinir);
+  border-radius: var(--yaricap-buton);
+  background-color: var(--renk-yuzey);
+  color: var(--renk-metin);
+  transition: border-color var(--gecis-suresi), box-shadow var(--gecis-suresi);
+}
+
+.arama-grubu input:hover,
+.form-alan input:hover,
+.form-alan select:hover,
+.form-alan textarea:hover {
+  border-color: var(--renk-mavi);
+}
+
+.kategori-butonlari {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.kategori-btn {
+  font-family: var(--font-govde);
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--renk-sinir);
+  background-color: var(--renk-yuzey);
+  color: var(--renk-metin);
+  cursor: pointer;
+  transition: background-color var(--gecis-suresi), color var(--gecis-suresi), border-color var(--gecis-suresi), transform var(--gecis-suresi);
+}
+
+.kategori-btn:hover {
+  border-color: var(--renk-bordo);
+  color: var(--renk-bordo);
+  transform: translateY(-1px);
+}
+
+.kategori-btn.aktif {
+  background-color: var(--renk-yesil);
+  border-color: var(--renk-yesil);
+  color: var(--renk-beyaz);
+}
+
+.durum-mesaji {
+  color: var(--renk-metin-ikincil);
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   Gezi Plani ve Iletisim Formu
+   ========================================================================== */
+.form-karti {
+  max-width: 680px;
+}
+
+.form-karti > p {
+  color: var(--renk-metin-ikincil);
+  margin-bottom: 1.5rem;
+}
+
+.form-alan {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1.15rem;
+}
+
+.form-alan label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.hata-mesaji {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--renk-hata);
+  min-height: 1.2em;
+}
+
+.gonder-btn {
+  font-family: var(--font-govde);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.8rem 1.75rem;
+  border: none;
+  border-radius: var(--yaricap-buton);
+  background-color: var(--renk-bordo);
+  color: var(--renk-beyaz);
+  cursor: pointer;
+  transition: background-color var(--gecis-suresi), transform var(--gecis-suresi);
+}
+
+.gonder-btn:hover {
+  background-color: var(--renk-bordo-koyu);
+  transform: translateY(-2px);
+}
+
+.form-geri-bildirim {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: var(--renk-basari);
+}
+
+/* ==========================================================================
+   Alt Bilgi (Footer)
+   ========================================================================== */
+.site-footer {
+  background-color: var(--renk-yuzey);
+  border-top: 1px solid var(--renk-sinir);
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+.footer-icerik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.92rem;
+  color: var(--renk-metin-ikincil);
+}
+
+.footer-linkler {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.footer-linkler a {
+  color: var(--renk-metin-ikincil);
+  font-weight: 500;
+}
+
+.footer-linkler a:hover {
+  color: var(--renk-bordo);
+}
